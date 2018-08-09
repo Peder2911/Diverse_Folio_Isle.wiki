@@ -37,13 +37,39 @@ The next prompt asks you to
 `Select data pre-treatment`
 
 To classify text, different kinds of transformations are required, or can help the analysis.
-DFI is currently equipped with a couple of transformers through the Able Glooming Pasture module, including a simple NER-script.
+DFI is currently equipped with a couple of transformers through the Able Glooming Pasture module, including a simple NER-script. 
 
-Transformations are not necessary for analysis, so you can skip this step if you have no reason to transform the data. To do this, simply select
+A useful transformation when performing pattern-matching is to transform the data with the option
 
-`None`
+`constructNlSep`
+
+This option splits all of the articles into sentence-entries, meaning that analysis can be performed on a sentence-basis instead of on the entire article text.
 
 ### 3 Select analysis method
+Next, you are asked to
+
+`Select analysis method``
+
+deScry is equipped with several analysis methods, with different requirements and dependencies.
+The different methods are not comparable, and will give you quite different results. Methods can be combined through subsequent analysis of output data, for example through classifying or clustering text that has been filtered with pattern-matching. As mentioned in the README, models for vectorizing and classifying text are not included with the code.
+
+The methods are:
+* `constructClassVecs` classify the data using a trained model in .rds format and a vectorizer
+* `constructClusterVecs` cluster the data using a trained vectorizer
+* `constructPatternSearch` return matches using a regex-based pattern.
+
+### A standard workflow:
+To perform a search for occurrences of the words Cease-fire / ceasefire / cease-fire / Truce / truce and so on, enter the following commands:
+*`select data source` <- `constructQueryDat``
+*`Please select source`<- choose a source
+*`Please enter query`<- `country_startyear_endyear`
+*`Select data pre-treatment`<-`constructNlSep`
+*`Separate sentences? (yes/no)`<-`yes`
+*`Select analysis method`<-`constructPatternSearch`
+*`Select field to search`<-`body`
+*`Select search engine`<-`regex`
+*`Enter search pattern (regex):`<-`[Cc]ease-?fire or [Tt]ruce or [Aa]rmistice`
+*`Enter outfile`<-Specify a file to write
 
 ### Overview
 
