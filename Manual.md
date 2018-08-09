@@ -33,7 +33,9 @@ Queries with large timeframes will take quite a long time, as the Montanus scrap
 To classify text, different kinds of transformations are required, or can help the analysis.
 DFI is currently equipped with a couple of transformers through the Able Glooming Pasture module, including a simple NER-script.
 
-Transformations are not necessary for analysis, so you can
+Transformations are not necessary for analysis, so you can skip this step if you have no reason to transform the data. To do this, simply select
+
+`none`
 
 ### Overview
 
