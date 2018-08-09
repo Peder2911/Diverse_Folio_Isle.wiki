@@ -7,7 +7,7 @@ The program will read and manipulate .csv files of data.
 This is particularly convenient when manipulating the same data several times, since the program outputs .csv files.
 
 ## SQLite database
-Database support allows you to use large amounts of cached data in analyses. There is currently no public support for building databases, for legal reasons.
+Database support allows you to use large amounts of cached data in analyses.
 
 ## Montanus query
 The main data gathering facility is the Montanus scraper, which allows you to gather data from one of Montanus' supported sources.
