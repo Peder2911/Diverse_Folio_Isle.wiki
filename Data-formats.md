@@ -1,4 +1,4 @@
-# Data formats
+# Sources
 Diverse folio isle supports multiple (Diverse) data sources;
 currently, these formats are supported:
 
