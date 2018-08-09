@@ -24,7 +24,7 @@ During runtime, data is formatted multiple times, to support different operation
 * ID is an identifier used to connect data to a specific Montanus query
 
 ## List-of-dictionaries python data frame
-This is the format produced by used by several python scripts to manipulate the data. This format supports direct JSON serialization. The format apes a conventional table format (ex. tab[1,'hello']), with list-entries being rows, and dictionary-keys being columns. All entries have the same dictionary-keys. Scripts that use this format include:
+This is the format produced by used by several python scripts to manipulate the data. This format supports direct JSON serialization. The format apes a conventional table format (ex. tab[1,'hello']), with list-entries being rows, and dictionary-keys being columns. (eg. data[0]['col']  ≈ data[0,'col']) Scripts that use this format include:
 
 * Montanus : Writes data in this format as a JSON string
 * dsFunctions.patternSearch : Uses this format to perform pattern searching on the data
