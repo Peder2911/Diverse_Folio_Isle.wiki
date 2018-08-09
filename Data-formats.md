@@ -28,6 +28,7 @@ This is the format produced by used by several python scripts to manipulate the 
 
 * Montanus : Writes data in this format as a JSON string
 * dsFunctions.patternSearch : Uses this format to perform pattern searching on the data
+* dsFunctions.validateCsv : Checks .csv input and makes sure all required columns are present
 
 The function dsFunctions.stringToStdFormat converts .csv-strings to this data format.
 Data in this format is passed through pipes as a .json - string.
