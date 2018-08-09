@@ -6,16 +6,19 @@ This guide will be updated as new features are added.
 (will add saner names to the menus, for now, everything is named construct*)
 
 ### 1 Select data source
-Select your data source. 
+First, you are prompted with
+
+`Select data source`
+
 The options are:
-* constructCsvDat : Read data from a csv file. If selected, you must specify a file path to read from.
-* constructDbDat : Read from a .db file. Similarly, you must specify a path if you select this option.
-* constructQueryDat: Read data from the internet, through the Montanus API.
+* `constructCsvDat` : Read data from a csv file. If selected, you must specify a file path to read from.
+* `constructDbDat` : Read from a .db file. Similarly, you must specify a path if you select this option.
+* `constructQueryDat`: Read data from the internet, through the Montanus API.
 
 #### Using the Montanus scraper:
 When constructQueryDat is selected, you must enter the following data:
-* Source : Select the website to query
-* Query : Specify the search pattern to use when querying the website.  
+* `Please select source` : Select the website to query
+* `Please enter query` : Specify the search pattern to use when querying the website.  
 
 Queries are currently formatted like this:
 
@@ -25,17 +28,22 @@ For example:
 
 `colombia_1989_2018`
 
-
 The query tells the scraper what to request from the selected source.
 Queries with large timeframes will take quite a long time, as the Montanus scraper is very polite, and requests with a sizeable delay.
 
 ### 2 Select data pre-treatment
+The next prompt asks you to
+
+`Select data pre-treatment`
+
 To classify text, different kinds of transformations are required, or can help the analysis.
 DFI is currently equipped with a couple of transformers through the Able Glooming Pasture module, including a simple NER-script.
 
 Transformations are not necessary for analysis, so you can skip this step if you have no reason to transform the data. To do this, simply select
 
-`none`
+`None`
+
+### 3 Select analysis method
 
 ### Overview
 
