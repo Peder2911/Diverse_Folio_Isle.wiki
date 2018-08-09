@@ -14,7 +14,9 @@ The main data gathering facility is the Montanus scraper, which allows you to ga
 
 # Runtime formats
 During runtime, data is formatted multiple times, to support different operations, and to support both Python and R. The data always conforms to the standard format, which these columns:
-###( headline | body | source | date | id )
+
+### ( headline | body | source | date | id )
+
 * Headline is the article headline
 * Body is the document body
 * Source is a link pointing to the document source
