@@ -60,16 +60,17 @@ The methods are:
 
 ### A standard workflow:
 To perform a search for occurrences of the words Cease-fire / ceasefire / cease-fire / Truce / truce and so on, enter the following commands:
-*`select data source` <- `constructQueryDat``
-*`Please select source`<- choose a source
-*`Please enter query`<- `country_startyear_endyear`
-*`Select data pre-treatment`<-`constructNlSep`
-*`Separate sentences? (yes/no)`<-`yes`
-*`Select analysis method`<-`constructPatternSearch`
-*`Select field to search`<-`body`
-*`Select search engine`<-`regex`
-*`Enter search pattern (regex):`<-`[Cc]ease-?fire or [Tt]ruce or [Aa]rmistice`
-*`Enter outfile`<-Specify a file to write
+
+* `select data source` <- `constructQueryDat``
+* `Please select source`<- choose a source
+* `Please enter query`<- `country_startyear_endyear`
+* `Select data pre-treatment`<-`constructNlSep`
+* `Separate sentences? (yes/no)`<-`yes`
+* `Select analysis method`<-`constructPatternSearch`
+* `Select field to search`<-`body`
+* `Select search engine`<-`regex`
+* `Enter search pattern (regex):`<-`[Cc]ease-?fire or [Tt]ruce or [Aa]rmistice`
+* `Enter outfile`<-Specify a file to write
 
 ### Overview
 
